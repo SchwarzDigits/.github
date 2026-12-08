@@ -29,7 +29,7 @@ When reporting a bug, include as much information as possible:
 ## Contributor License Agreement
 
 Before we can accept your contribution, you will be asked to sign our
-Contributor License Agreement (CLA). The CLA clarifies the terms under
+[Contributor License Agreement (CLA)](CLA.md). The CLA clarifies the terms under
 which you contribute and ensures we can use your contribution in our
 projects.
 
